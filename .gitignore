@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local Netlify folder
+.netlify
+
+# Environment variables
+.env
+.env.local
+
+# Editor
+.vscode/
+*.local
+
+# Windows artifacts
+nul

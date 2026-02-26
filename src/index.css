@@ -1,0 +1,140 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ============================================================
+   BRAWL-STYLE HOME SCREEN
+   ============================================================ */
+
+.brawl-gradient {
+  background: linear-gradient(160deg, #3730a3 0%, #4f46e5 25%, #7c3aed 50%, #6d28d9 75%, #4338ca 100%);
+}
+
+.motion-lines {
+  background-image: repeating-linear-gradient(
+    45deg, transparent, transparent 30px,
+    rgba(255,255,255,0.07) 30px, rgba(255,255,255,0.07) 60px
+  );
+}
+
+.glossy-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.text-stroke {
+  -webkit-text-stroke: 1.5px #172554;
+}
+
+.text-stroke-sm {
+  -webkit-text-stroke: 1px #000;
+}
+
+.gold-glow {
+  filter: drop-shadow(0 0 15px rgba(255, 215, 0, 0.6));
+}
+
+.logo-text-base {
+  background: linear-gradient(180deg, #FFEB3B 30%, #F59E0B 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.sphere-blue {
+  background: radial-gradient(circle at 35% 35%, #93c5fd, #2563eb, #1e40af) !important;
+  box-shadow: 0 10px 20px -3px rgba(0,0,0,0.5), inset 0 6px 10px rgba(255,255,255,0.5), inset 0 -6px 8px rgba(0,0,0,0.25);
+}
+
+.sphere-purple {
+  background: radial-gradient(circle at 35% 35%, #c4b5fd, #7c3aed, #5b21b6) !important;
+  box-shadow: 0 10px 20px -3px rgba(0,0,0,0.5), inset 0 6px 10px rgba(255,255,255,0.5), inset 0 -6px 8px rgba(0,0,0,0.25);
+}
+
+.sphere-green {
+  background: radial-gradient(circle at 35% 35%, #86efac, #16a34a, #14532d) !important;
+  box-shadow: 0 10px 20px -3px rgba(0,0,0,0.5), inset 0 6px 10px rgba(255,255,255,0.5), inset 0 -6px 8px rgba(0,0,0,0.25);
+}
+
+.glossy-coin {
+  background: radial-gradient(circle at 30% 30%, #fde047, #ca8a04);
+  box-shadow: inset 0 2px 4px rgba(255,255,255,0.6), 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.glossy-diamond {
+  background: radial-gradient(circle at 30% 30%, #22d3ee, #0891b2);
+  box-shadow: inset 0 2px 4px rgba(255,255,255,0.6), 0 2px 4px rgba(0,0,0,0.3);
+}
+
+/* ============================================================
+   UNIFIED GAME THEME — Purple/Gold Brawl Stars
+   ============================================================ */
+
+/* Deep purple background with subtle stripe overlay */
+.game-bg {
+  background: repeating-linear-gradient(45deg, transparent, transparent 40px, rgba(255,255,255,0.03) 40px, rgba(255,255,255,0.03) 80px),
+    linear-gradient(160deg, #1e1b4b 0%, #312e81 30%, #4c1d95 60%, #2e1065 100%);
+}
+
+/* Main card — replaces bg-black/50 backdrop-blur everywhere */
+.game-card {
+  background: linear-gradient(135deg, rgba(30, 27, 75, 0.9), rgba(49, 46, 129, 0.85));
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+/* Inner section inside game cards */
+.game-card-inner {
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* 3D button press effect */
+.btn-3d {
+  border-bottom-width: 4px;
+  transition: all 0.15s;
+}
+.btn-3d:active {
+  transform: translateY(2px);
+  border-bottom-width: 0px;
+}
+
+/* World Cup gold theme */
+.wc-bg {
+  background: repeating-linear-gradient(45deg, transparent, transparent 40px, rgba(255,255,255,0.03) 40px, rgba(255,255,255,0.03) 80px),
+    linear-gradient(160deg, #78350f 0%, #92400e 30%, #b45309 60%, #78350f 100%);
+}
+
+/* Prevent pull-to-refresh on mobile */
+html, body {
+  overscroll-behavior: none;
+}
+
+/* Smoother animations */
+@media (prefers-reduced-motion: no-preference) {
+  * {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Ad container styling */
+.ad-container {
+  min-height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

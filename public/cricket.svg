@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Cricket Bat -->
+  <rect x="29" y="4" width="6" height="32" rx="1" fill="#8B4513"/>
+  <rect x="26" y="32" width="12" height="20" rx="2" fill="#DEB887"/>
+  <rect x="26" y="32" width="12" height="3" fill="#8B4513"/>
+  
+  <!-- Cricket Ball -->
+  <circle cx="48" cy="16" r="8" fill="#cc2222"/>
+  <path d="M42 12 Q48 16 42 20" stroke="#fff" stroke-width="1.5" fill="none"/>
+  <path d="M54 12 Q48 16 54 20" stroke="#fff" stroke-width="1.5" fill="none"/>
+</svg>
